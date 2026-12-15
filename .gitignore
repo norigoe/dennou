@@ -1,0 +1,14 @@
+# コンパイルしたファイル
+*.class
+
+# パスワード・鍵
+db.properties
+*.pem
+
+# 個人の設定・OSが作るファイル
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ログ
+*.log
