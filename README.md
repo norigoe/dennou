@@ -32,3 +32,8 @@
 ## 4. 制作者
 
 情報処理科2年 5班（松井・岡野・宮﨑・中山・佐々木・竹内）
+
+## 5.進捗確認手法
+スプレッドシート （盛り込む機能も担当もAIが決めたものでまだ確定ではない。時間あるときに確認して変更してください）
+ (https://docs.google.com/spreadsheets/d/1ZK54FQpObEX5NHnDReqZSalO3bSi5ZHN/edit?usp=sharing&ouid=113091247679618242711&rtpof=true&sd=true)
+
